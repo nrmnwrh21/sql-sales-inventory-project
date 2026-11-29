@@ -60,4 +60,4 @@ All 10 queries were run and checked in SQLite. If you use MySQL or PostgreSQL an
 
 ## Author
 
-Nur Munawwarah | Computer Engineering graduate with database engineering internship experience | nmunawwarah3@gmail.com
+Nur Munawwarah | Computer Engineering graduate with database engineering internship experience | nurmunawwarah1@gmail.com
