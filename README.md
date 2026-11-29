@@ -47,7 +47,10 @@ The script uses standard SQL. Dates are stored as text in `YYYY-MM-DD` format so
 
 ```
 Total Revenue Per Product
+
+
 <img width="198" height="120" alt="image" src="https://github.com/user-attachments/assets/6f0660d5-02f4-4102-b794-a68ff8aaafc5" />
+
 
 screenshots/q08_customer_ranking.png
 ```
