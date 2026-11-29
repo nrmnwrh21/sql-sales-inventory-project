@@ -45,19 +45,14 @@ The script uses standard SQL. Dates are stored as text in `YYYY-MM-DD` format so
 
 ## Sample results
 
-```
 Total Revenue Per Product.
-
 
 <img width="198" height="120" alt="image" src="https://github.com/user-attachments/assets/6f0660d5-02f4-4102-b794-a68ff8aaafc5" />.
 
 
 Customer Ranking By Total Spend
 
-
 <img width="307" height="145" alt="image" src="https://github.com/user-attachments/assets/37eb2e52-d318-45b6-8fcf-8afe02d58245" />.
-
-```
 
 ## Testing
 
